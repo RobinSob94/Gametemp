@@ -617,6 +617,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0b61f0c2a5d01a49b22f20b55afe600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishDead
+  isDead: 0
 --- !u!82 &381115234
 AudioSource:
   m_ObjectHideFlags: 0
@@ -781,7 +782,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.58626175, y: -11}
+  m_Offset: {x: 1.3365693, y: -11}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -791,7 +792,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.226536, y: 1}
+  m_Size: {x: 6.727151, y: 1}
   m_EdgeRadius: 0
 --- !u!61 &391406136
 BoxCollider2D:
@@ -827,7 +828,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.24286413, y: 0}
+  m_Offset: {x: 1.3214316, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -837,7 +838,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.5093775, y: 1}
+  m_Size: {x: 6.6665125, y: 1}
   m_EdgeRadius: 0
 --- !u!1 &410087039
 GameObject:

@@ -5,7 +5,7 @@ using TMPro;
 [RequireComponent(typeof(AudioSource))]
 public class FishDead : MonoBehaviour
 {
-    private bool isDead = false;
+    public bool isDead = false;
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
